@@ -2,6 +2,12 @@
 
 Um sistema simples de gerenciamento de estoque desenvolvido em C# Windows Forms, ideal para aprendizado e uso em pequenos negócios.
 
+📸 Screenshots
+
+<img width="686" height="688" alt="{EF878CA7-E296-4E21-A3CF-24B871276620}" src="https://github.com/user-attachments/assets/475158c8-9d1b-418f-9ccf-50574eeea0ec" />
+<img width="687" height="692" alt="{7E04FD18-F900-48DE-BD72-80A82E369AA9}" src="https://github.com/user-attachments/assets/b02f954e-603c-4fd0-ab9c-8ed9e943e59d" />
+<img width="689" height="689" alt="{DEA82C5E-BD46-4AC5-B481-C2E58A92DA85}" src="https://github.com/user-attachments/assets/b8913d4e-f26f-4f7f-b6ac-50c7fe77d336" />
+
 🚀 Funcionalidades
 🔹 Aba Entrada
 
@@ -103,15 +109,6 @@ Execute o projeto (F5).
 Pode ser publicado via ClickOnce, Setup Project (MSI) ou Inno Setup.
 
 Exemplo com Inno Setup incluso em /instalador.
-
-📸 Screenshots
-
-<img width="686" height="688" alt="{EF878CA7-E296-4E21-A3CF-24B871276620}" src="https://github.com/user-attachments/assets/475158c8-9d1b-418f-9ccf-50574eeea0ec" />
-<img width="687" height="692" alt="{7E04FD18-F900-48DE-BD72-80A82E369AA9}" src="https://github.com/user-attachments/assets/b02f954e-603c-4fd0-ab9c-8ed9e943e59d" />
-<img width="689" height="689" alt="{DEA82C5E-BD46-4AC5-B481-C2E58A92DA85}" src="https://github.com/user-attachments/assets/b8913d4e-f26f-4f7f-b6ac-50c7fe77d336" />
-
-
-
 
 📌 Status do Projeto
 
